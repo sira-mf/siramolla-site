@@ -91,6 +91,21 @@
       font-size: 12px;
       cursor: pointer;
     }
+
+    /* "volver al index" at the end of the project */
+    .back {
+      margin: 24px 0 40px;
+    }
+
+    .back a {
+      color: #2a2a2a;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .back a:hover {
+      color: #0066ff;
+    }
   </style>
 </head>
 
@@ -152,6 +167,10 @@ Music &amp; Sound Design: Studio Teiwas
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2024/03/ADI_PRED_CLIP_STILLS_3.5.1.jpg" loading="lazy" alt="">
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2024/03/ADI_PRED_24_5S_H_STILL_1.1.1.jpg" loading="lazy" alt="">
     </div>
+
+
+    <!-- BACK -->
+    <p class="back"><a onclick="window.parent.closeModal ? window.parent.closeModal() : (location.href = 'index.html')">volver al index</a></p>
 
   </main>
 

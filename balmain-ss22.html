@@ -91,6 +91,21 @@
       font-size: 12px;
       cursor: pointer;
     }
+
+    /* "volver al index" at the end of the project */
+    .back {
+      margin: 24px 0 40px;
+    }
+
+    .back a {
+      color: #2a2a2a;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .back a:hover {
+      color: #0066ff;
+    }
   </style>
 </head>
 
@@ -159,6 +174,10 @@ OST &amp; Sound Design: Grotto Sound
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/BALMAIN_4_ELY_CLUTCH_cc_fixed-1-00-00-08_crop_CC_1.1.1.jpg" loading="lazy" alt="">
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/3.jpg" loading="lazy" alt="">
     </div>
+
+
+    <!-- BACK -->
+    <p class="back"><a onclick="window.parent.closeModal ? window.parent.closeModal() : (location.href = 'index.html')">volver al index</a></p>
 
   </main>
 

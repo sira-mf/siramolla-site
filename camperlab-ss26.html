@@ -91,6 +91,21 @@
       font-size: 12px;
       cursor: pointer;
     }
+
+    /* "volver al index" at the end of the project */
+    .back {
+      margin: 24px 0 40px;
+    }
+
+    .back a {
+      color: #2a2a2a;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .back a:hover {
+      color: #0066ff;
+    }
   </style>
 </head>
 
@@ -134,6 +149,10 @@ project coordinator: dafne vázquez
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2026/05/CAMPERLAB_SS26_SKETCH_104449-scaled.jpg" loading="lazy" alt="">
       <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2026/05/Untitled-3-copy5.jpg" loading="lazy" alt="">
     </div>
+
+
+    <!-- BACK -->
+    <p class="back"><a onclick="window.parent.closeModal ? window.parent.closeModal() : (location.href = 'index.html')">volver al index</a></p>
 
   </main>
 
