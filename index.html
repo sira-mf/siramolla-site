@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
   <meta charset="utf-8">
+  <!-- keep the site in English: no automatic browser translation -->
+  <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>sira mollá</title>
 
@@ -167,7 +169,7 @@
       transform: rotate(-45deg);
     }
 
-    /* "suelta para volver" hint, shown while pulling the popup */
+    /* "release to go back" hint, shown while pulling the popup */
     .pull-hint {
       position: absolute;
       left: 0;
@@ -270,7 +272,7 @@
   <div class="preview" id="preview"><video id="previewVideo" muted loop playsinline></video></div>
 
   <div class="modal" id="modal">
-    <div class="pull-hint" id="pullHint"><span>suelta para volver</span></div>
+    <div class="pull-hint" id="pullHint"><span>release to go back</span></div>
 
     <div class="modal-content">
       <button class="close-btn" onclick="closeModal()" aria-label="close">
