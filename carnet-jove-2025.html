@@ -11,6 +11,11 @@
       box-sizing: border-box;
     }
 
+    html,
+    body {
+      overscroll-behavior-y: none;
+    }
+
     body {
       margin: 0;
       background: #fff;
@@ -33,6 +38,11 @@
 
     p {
       margin: 0;
+    }
+
+    /* credit lines where olimpic appears */
+    .olimpic {
+      text-decoration: underline;
     }
 
     .title {
@@ -103,9 +113,9 @@
     <!-- CREDITS -->
     <p class="credits">
 Agency: Evil Love<br>
-Directed by: Cesar Rodrez x OLIMPIC.TV<br>
-Produced by: OLIMPIC.TV &amp; Good Company<br>
-Creative Post Studio: OLIMPIC.TV<br>
+<span class="olimpic">Directed by: Cesar Rodrez x OLIMPIC.TV</span><br>
+<span class="olimpic">Produced by: OLIMPIC.TV &amp; Good Company</span><br>
+<span class="olimpic">Creative Post Studio: OLIMPIC.TV</span><br>
 Executive Producer: Sira Mollá<br>
 Concept Artist: Noha Manfredi<br>
 Character Design: Noha Manfredi, Clara Teresa<br>

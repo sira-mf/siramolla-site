@@ -11,6 +11,11 @@
       box-sizing: border-box;
     }
 
+    html,
+    body {
+      overscroll-behavior-y: none;
+    }
+
     body {
       margin: 0;
       background: #fff;
@@ -33,6 +38,11 @@
 
     p {
       margin: 0;
+    }
+
+    /* credit lines where olimpic appears */
+    .olimpic {
+      text-decoration: underline;
     }
 
     .title {
@@ -102,12 +112,12 @@
 
     <!-- CREDITS -->
     <p class="credits">
-production: olimpic<br>
+<span class="olimpic">production: olimpic</span><br>
 creative direction: daniel dalfó<br>
 co-direction: cesar rodrez, daniel dalfó<br>
 executive producer: sira mollá<br>
 head of production: alexia guillot<br>
-post-production: olimpic<br>
+<span class="olimpic">post-production: olimpic</span><br>
 art direction, edit & cinematography: cesar rodrez<br>
 cg artists: cesar rodrez, albert gavalda, telmo garai, mike fernández<br>
 storyboard: noha manfredi<br>
