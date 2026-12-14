@@ -74,6 +74,33 @@
       color: #0066ff;
     }
 
+
+    /* Hover preview */
+    .preview {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 50;
+      width: 280px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      background: #f2f2f2;
+    }
+
+    .preview.on {
+      opacity: 1;
+    }
+
+    .preview video {
+      display: block;
+      width: 100%;
+    }
+
+    @media (hover: none), (max-width: 700px) {
+      .preview { display: none; }
+    }
+
     /* Modal */
     .modal {
       display: none;
@@ -102,13 +129,14 @@
       border: 0;
     }
 
+    /* 44px touch area, the X itself still looks 18px */
     .close-btn {
       position: absolute;
-      top: 16px;
-      right: 16px;
+      top: 3px;
+      right: 3px;
       z-index: 10;
-      width: 18px;
-      height: 18px;
+      width: 44px;
+      height: 44px;
       padding: 0;
       cursor: pointer;
       background: none;
@@ -118,8 +146,8 @@
     .close-btn span {
       position: absolute;
       top: 50%;
-      left: 0;
-      width: 100%;
+      left: 13px;
+      width: 18px;
       height: 1px;
       background: #2a2a2a;
     }
@@ -149,7 +177,7 @@
       }
 
       .close-btn {
-        top: calc(32px + env(safe-area-inset-top));
+        top: calc(19px + env(safe-area-inset-top));
       }
     }
   </style>
@@ -184,24 +212,26 @@
     <p class="archive-title">archive</p>
 
     <p class="projects">
-      <a onclick="openModal('atiissu-desert-cowboy.html')">atiissu desert cowboy</a><br>
-      <a onclick="openModal('gentle-monster.html')">gentle monster bold</a><br>
-      <a onclick="openModal('gucci-la-famiglia.html')">gucci la famiglia</a><br>
-      <a onclick="openModal('camperlab-ss26.html')">camperlab ss26</a><br>
-      <a href="https://www.olimpic.tv/amaia-aralar/" target="_blank" rel="noopener noreferrer">amaia aralar music video</a><br>
-      <a href="https://www.olimpic.tv/tokyo-legless/" target="_blank" rel="noopener noreferrer">save room games tokyo legless</a><br>
-      <a href="https://www.olimpic.tv/balenciaga-fall-24/" target="_blank" rel="noopener noreferrer">balenciaga fall 24</a><br>
-      <a href="https://www.olimpic.tv/adidas-speedportal/" target="_blank" rel="noopener noreferrer">adidas football speedportal</a><br>
-      <a href="https://www.olimpic.tv/balmain-the-blaze/" target="_blank" rel="noopener noreferrer">balmain the blaze</a><br>
-      <a href="https://www.olimpic.tv/marc-jacobs-holiday-24/" target="_blank" rel="noopener noreferrer">marc jacobs holiday 24</a><br>
-      <a href="https://www.olimpic.tv/carnet-jove-2025/" target="_blank" rel="noopener noreferrer">gencat.cat carnet jove 25</a><br>
-      <a href="https://www.olimpic.tv/adidas-football-predator-ss24/" target="_blank" rel="noopener noreferrer">adidas football predator ss24</a><br>
-      <a href="https://www.olimpic.tv/desigualnot-the-same/" target="_blank" rel="noopener noreferrer">desigual not the same</a><br>
-      <a href="https://www.olimpic.tv/aldiohne-hype/" target="_blank" rel="noopener noreferrer">aldi ohne hype</a><br>
-      <a href="https://www.olimpic.tv/michael-kors-hollywood-film/" target="_blank" rel="noopener noreferrer">michael kors spring 23</a><br>
-      <a href="https://www.olimpic.tv/balmain-ss22/" target="_blank" rel="noopener noreferrer">balmain ss22</a><br>
+      <a onclick="openModal('atiissu-desert-cowboy.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1186846526/rendition/2160p/file.mp4%20%282160p%29.mp4?loc=external&amp;signature=c1c44d58379349b8c8bd321ccefb78a92e3881755476dfadc82a13aab784cd8e">atiissu desert cowboy</a><br>
+      <a onclick="openModal('gentle-monster.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1115130359/rendition/2160p/file.mp4?loc=external&amp;signature=f2e0bfb4cdc82f2769f7b3ac5de8ea8d8fc5f74639a493b070f0fd38f8c919d4">gentle monster bold</a><br>
+      <a onclick="openModal('gucci-la-famiglia.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1176117848/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&amp;signature=c1eed61bc627e4d9a984558194ef02fbc7d52f0828a1a31291793ef64709c621">gucci la famiglia</a><br>
+      <a onclick="openModal('camperlab-ss26.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1176167345/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&amp;signature=a08136d4752035fb71c5ea3cb34c4ec506b092f150778dfad694eeffaf724ee9">camperlab ss26</a><br>
+      <a onclick="openModal('amaia-aralar.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1133066365/rendition/1440p/file.mp4%20%281440p%29.mp4?loc=external&amp;signature=d705fd70a7c902e9ac43799094929628e6184a89a5694149d81864a85ae48c47">amaia aralar music video</a><br>
+      <a onclick="openModal('tokyo-legless.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1142498414/rendition/2160p/file.mp4%20%282160p%29.mp4?loc=external&amp;signature=39be0182eed1fdc5050d6037d07b76112eff069bc096c5edcc2cc5e27f22c110">save room games tokyo legless</a><br>
+      <a onclick="openModal('balenciaga-fall-24.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1059758356/rendition/1080p/file.mp4?loc=external&amp;signature=719f12c4e5f99aca41e89dc8197e94b77f7ed72ef441154d40efaaa8a2681ac5&amp;user_id=193989670">balenciaga fall 24</a><br>
+      <a onclick="openModal('adidas-speedportal.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/795638299/rendition/1080p/file.mp4?loc=external&amp;signature=906feeca19eea00109c258e1e65d53eb19ab5c57df8eb0ac0f6f86ed2ef1bb7b">adidas football speedportal</a><br>
+      <a onclick="openModal('balmain-the-blaze.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/833589646/rendition/2160p/file.mp4?loc=external&amp;signature=211075db32aa314f28cf2b3bab9c41296d1ea22bf8a74bd46bfe8fd300f80a40">balmain the blaze</a><br>
+      <a onclick="openModal('marc-jacobs-holiday-24.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1050809104/rendition/1080p/file.mp4?loc=external&amp;signature=da63dffe45812b698be5b8311a1ed163880d6844ee4023bf10c0cf894021ae1b&amp;user_id=193989670">marc jacobs holiday 24</a><br>
+      <a onclick="openModal('carnet-jove-2025.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/1059733134/rendition/1080p/file.mp4?loc=external&amp;signature=4acfe4922f8e500dd916ec158ea7d6a585f2221a50d188f74fcdbc94af3a8e1f&amp;user_id=193989670">gencat.cat carnet jove 25</a><br>
+      <a onclick="openModal('adidas-football-predator-ss24.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/922976424/rendition/1080p/file.mp4?loc=external&amp;signature=29ae021bd52183adeef8e758023f59871ed9c5acec7cc6651ccb10a387f41805">adidas football predator ss24</a><br>
+      <a onclick="openModal('desigualnot-the-same.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/795586056/rendition/1080p/file.mp4?loc=external&amp;signature=f704b8c97c31f77b8678aa99f4cbee4910012d4f3e741d2f674c57de4d55014d">desigual not the same</a><br>
+      <a onclick="openModal('aldiohne-hype.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/824817418/rendition/1080p/file.mp4?loc=external&amp;signature=f25fb6fbde3d378c085f8e897735fb6a0d6f38f6534b1a5deff4f9e548ff47ca">aldi ohne hype</a><br>
+      <a onclick="openModal('michael-kors-hollywood-film.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/879375139/rendition/1080p/file.mp4?loc=external&amp;signature=f0b2b303a8a02f760adac8ba3ebf6d48b8d7dd715ad92cdda7348346d2e66619">michael kors spring 23</a><br>
+      <a onclick="openModal('balmain-ss22.html')" data-preview="https://player.vimeo.com/progressive_redirect/playback/795610922/rendition/1080p/file.mp4?loc=external&amp;signature=eb502332c487c66eb19a333f4925a324046e5ddf477e92953479b3c68562fde7">balmain ss22</a><br>
     </p>
   </main>
+
+  <div class="preview" id="preview"><video id="previewVideo" muted loop playsinline></video></div>
 
   <div class="modal" id="modal">
     <div class="modal-content">
@@ -215,15 +245,36 @@
   </div>
 
   <script>
+    // The popup gets its own step in the browser history,
+    // so "back" (swipe on iPhone, back button on Android) closes it.
+    const modal = document.getElementById("modal");
+    const modalFrame = document.getElementById("modalFrame");
+
     function openModal(url) {
-      document.getElementById("modalFrame").src = url;
-      document.getElementById("modal").style.display = "flex";
+      // replace() avoids adding extra history steps inside the iframe
+      modalFrame.contentWindow.location.replace(url);
+      modal.style.display = "flex";
+      if (!(history.state && history.state.modal)) {
+        history.pushState({ modal: url }, "");
+      }
+    }
+
+    function hideModal() {
+      modal.style.display = "none";
+      modalFrame.contentWindow.location.replace("about:blank");
     }
 
     function closeModal() {
-      document.getElementById("modal").style.display = "none";
-      document.getElementById("modalFrame").src = "";
+      if (history.state && history.state.modal) {
+        history.back(); // hideModal runs on popstate
+      } else {
+        hideModal();
+      }
     }
+
+    window.addEventListener("popstate", function() {
+      if (modal.style.display === "flex") hideModal();
+    });
 
     document.getElementById("modal").addEventListener("click", function(e) {
       if (e.target === this) closeModal();
@@ -231,6 +282,33 @@
 
     document.addEventListener("keydown", function(e) {
       if (e.key === "Escape") closeModal();
+    });
+
+    // Hover preview
+    const preview = document.getElementById("preview");
+    const previewVideo = document.getElementById("previewVideo");
+
+    document.querySelectorAll(".projects a[data-preview]").forEach(function(link) {
+      link.addEventListener("mouseenter", function() {
+        previewVideo.src = link.dataset.preview;
+        previewVideo.play().catch(function() {});
+        preview.classList.add("on");
+      });
+      link.addEventListener("mouseleave", hidePreview);
+      link.addEventListener("click", hidePreview);
+    });
+
+    function hidePreview() {
+      preview.classList.remove("on");
+      previewVideo.pause();
+    }
+
+    document.addEventListener("mousemove", function(e) {
+      const w = preview.offsetWidth, h = preview.offsetHeight || 160;
+      let x = e.clientX + 24, y = e.clientY - h / 2;
+      if (x + w > window.innerWidth - 10) x = e.clientX - w - 24;
+      y = Math.max(10, Math.min(y, window.innerHeight - h - 10));
+      preview.style.transform = "translate(" + x + "px," + y + "px)";
     });
   </script>
 

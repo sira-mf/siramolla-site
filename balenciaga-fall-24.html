@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>balenciaga fall 24</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #2a2a2a;
+      font-family: "Freight Text", Georgia, serif;
+      font-size: 15px;
+      line-height: 1.2;
+      text-transform: lowercase;
+    }
+
+    main {
+      padding: 12px 6px 6px;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding-top: 32px;
+      }
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .title {
+      margin-bottom: 10px;
+    }
+
+    .credits {
+      margin-bottom: 10px;
+      columns: 1;
+    }
+
+    /* MEDIA */
+
+    .media {
+      width: 100%;
+      display: block;
+    }
+
+    .hero {
+      margin-bottom: 10px;
+    }
+
+    .dump img,
+    .dump video {
+      margin: 0;
+    }
+
+    video {
+      background: #000;
+    }
+
+    /* MUTE BUTTON */
+
+    .video-wrapper {
+      position: relative;
+    }
+
+    .mute-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      border: none;
+      padding: 6px 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAME -->
+    <p class="title">balenciaga fall 24</p>
+
+    <!-- HERO VIDEO -->
+    <div class="video-wrapper hero">
+      <video id="gmVideo" class="media" autoplay muted loop playsinline preload="auto">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/1059758356/rendition/1080p/file.mp4?loc=external&amp;signature=719f12c4e5f99aca41e89dc8197e94b77f7ed72ef441154d40efaaa8a2681ac5&amp;user_id=193989670" type="video/mp4">
+      </video>
+
+      <button class="mute-btn" onclick="toggleMute()">sound</button>
+    </div>
+
+    <!-- CREDITS -->
+    <p class="credits">
+Creative Studio: OLIMPIC.TV<br>
+Written by: Mau Morgo<br>
+Creative Direction: Mau Morgo &amp; Cesar Rodrez<br>
+Executive Producer: Sira Mollá<br>
+CG Lead: Alex Luque Garcia<br>
+Mocap Artist: Marta Ros
+</p>
+
+    <!-- DUMP -->
+    <div class="dump">
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/1059786156/rendition/1080p/file.mp4?loc=external&amp;signature=6c9ad3b0d8daa957f62e0d1160919f9f2f2934847a31b01497613486b9add86d&amp;user_id=193989670" type="video/mp4">
+      </video>
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/1059784579/rendition/1080p/file.mp4?loc=external&amp;signature=b47ccf9fe888e588450578c1d04dfac313a986444c2e2827983a54ed64b5d196&amp;user_id=193989670" type="video/mp4">
+      </video>
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2025/02/balenciaga_fall24_vimeo_thumb.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2025/02/blncg_dump-04.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2025/02/Untitled_1.1.1.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2025/02/Untitled_1.1.1-1.jpg" loading="lazy" alt="">
+    </div>
+
+  </main>
+
+  <script>
+    const video = document.getElementById("gmVideo");
+
+    function toggleMute() {
+      video.muted = !video.muted;
+    }
+  </script>
+
+</body>
+</html>

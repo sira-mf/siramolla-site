@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>balmain the blaze</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #2a2a2a;
+      font-family: "Freight Text", Georgia, serif;
+      font-size: 15px;
+      line-height: 1.2;
+      text-transform: lowercase;
+    }
+
+    main {
+      padding: 12px 6px 6px;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding-top: 32px;
+      }
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .title {
+      margin-bottom: 10px;
+    }
+
+    .credits {
+      margin-bottom: 10px;
+      columns: 1;
+    }
+
+    /* MEDIA */
+
+    .media {
+      width: 100%;
+      display: block;
+    }
+
+    .hero {
+      margin-bottom: 10px;
+    }
+
+    .dump img,
+    .dump video {
+      margin: 0;
+    }
+
+    video {
+      background: #000;
+    }
+
+    /* MUTE BUTTON */
+
+    .video-wrapper {
+      position: relative;
+    }
+
+    .mute-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      border: none;
+      padding: 6px 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAME -->
+    <p class="title">balmain the blaze</p>
+
+    <!-- HERO VIDEO -->
+    <div class="video-wrapper hero">
+      <video id="gmVideo" class="media" autoplay muted loop playsinline preload="auto">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/833589646/rendition/2160p/file.mp4?loc=external&amp;signature=211075db32aa314f28cf2b3bab9c41296d1ea22bf8a74bd46bfe8fd300f80a40" type="video/mp4">
+      </video>
+
+      <button class="mute-btn" onclick="toggleMute()">sound</button>
+    </div>
+
+    <!-- CREDITS -->
+    <p class="credits">
+Client: Balmain<br>
+Starring: Cher<br>
+Agency: Now Open<br>
+Production Company: Now Open<br>
+Director: An Le for Now Open<br>
+Creative Director: Olivier Rousteing<br>
+Artistic Directors: Michail Pelet, Victoria Pavon<br>
+Talent Representation: Patter Sean for Sam Worldwide Agency<br>
+VFX Creative Studio: Olimpic<br>
+VFX Creative Director: Cesar Rodrez<br>
+Executive Producer: Sira Mollá<br>
+Production Design / Art Direction: Sergio Razorade<br>
+Compositing Lead: Alain Laza<br>
+CG Artists: Javier Polo, Daniel Benza, Pol Soler, Alba F. Lopez, Sergio Razorade<br>
+Compositing: Alain Laza, Juan Manuel Reyes
+</p>
+
+    <!-- DUMP -->
+    <div class="dump">
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/833588669/rendition/1080p/file.mp4?loc=external&amp;signature=a53024fbd80c859366675c0448a2a1ee3eac530a4d92b9259d4844d2ffaf4314" type="video/mp4">
+      </video>
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/833595880/rendition/1080p/file.mp4?loc=external&amp;signature=25bb399f18c76b522e8da5ff0322be34ec9c47077e4ee35a00d0e69d36865035" type="video/mp4">
+      </video>
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.6.2-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.2-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.5-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2022/12/vlcsnap-2023-02-22-14h54m53s816.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.5.2-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.5.3-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.5.5-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_2.1.1_2.1-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.6.9-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_1.6-scaled.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/B_THE_BLAZE_STILLS_2.3-scaled.jpg" loading="lazy" alt="">
+    </div>
+
+  </main>
+
+  <script>
+    const video = document.getElementById("gmVideo");
+
+    function toggleMute() {
+      video.muted = !video.muted;
+    }
+  </script>
+
+</body>
+</html>

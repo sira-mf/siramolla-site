@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>adidas football speedportal</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #2a2a2a;
+      font-family: "Freight Text", Georgia, serif;
+      font-size: 15px;
+      line-height: 1.2;
+      text-transform: lowercase;
+    }
+
+    main {
+      padding: 12px 6px 6px;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding-top: 32px;
+      }
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .title {
+      margin-bottom: 10px;
+    }
+
+    .credits {
+      margin-bottom: 10px;
+      columns: 1;
+    }
+
+    /* MEDIA */
+
+    .media {
+      width: 100%;
+      display: block;
+    }
+
+    .hero {
+      margin-bottom: 10px;
+    }
+
+    .dump img,
+    .dump video {
+      margin: 0;
+    }
+
+    video {
+      background: #000;
+    }
+
+    /* MUTE BUTTON */
+
+    .video-wrapper {
+      position: relative;
+    }
+
+    .mute-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      border: none;
+      padding: 6px 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAME -->
+    <p class="title">adidas football speedportal</p>
+
+    <!-- HERO VIDEO -->
+    <div class="video-wrapper hero">
+      <video id="gmVideo" class="media" autoplay muted loop playsinline preload="auto">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/795638299/rendition/1080p/file.mp4?loc=external&amp;signature=906feeca19eea00109c258e1e65d53eb19ab5c57df8eb0ac0f6f86ed2ef1bb7b" type="video/mp4">
+      </video>
+
+      <button class="mute-btn" onclick="toggleMute()">sound</button>
+    </div>
+
+    <!-- CREDITS -->
+    <p class="credits">
+Client: Adidas Football<br>
+Agency: Attitude Studio<br>
+Creative Studio: Attitude Studio<br>
+Creative Director: Ben Schosmann<br>
+Creative Leads: Etienne Vles, Henry Barton-Wong<br>
+Business Director: Kiko Bergallo<br>
+Account Manager: Justin Kniesel<br>
+Production: Bhavna Shivayogimath<br>
+Production Company: Olimpic<br>
+CG Creative Director: Cesar Rodrez<br>
+Executive Producer: Sira Mollá<br>
+CG Lead: Alain Laza<br>
+CG Artists: Javier Polo, Pol Soler, Alba F. Lopez<br>
+Compositing: Alain Laza<br>
+OST &amp; Sound Design: Grotto Sound<br>
+3D Scan: Klone
+</p>
+
+    <!-- DUMP -->
+    <div class="dump">
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/795621775/rendition/1080p/file.mp4?loc=external&amp;signature=3a141201513815804284c1c5df61e42551532096bdecd6536e6130f63c0adb38" type="video/mp4">
+      </video>
+      <video class="media" autoplay muted loop playsinline preload="metadata">
+        <source src="https://player.vimeo.com/progressive_redirect/playback/1034299042/rendition/1080p/file.mp4?loc=external&amp;signature=665274be9618cba5b8bf7eb37adcbf331e4fd44b288b371b81b52ca40bc8b042" type="video/mp4">
+      </video>
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_06_11.Imagen-fija002.png" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/vlcsnap-2023-02-27-16h23m59s110.png" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Untitled_1.1.1-1.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_04_02.Imagen-fija001.png" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/FW22_XSPEEDPORTAL_PRODUCT-_PORTADA.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_13_22.Imagen-fija003.png" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_16_11.Imagen-fija004.png" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_02_02.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/Balmain-_-The-Blaze.00_00_09_05.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/GRID_STILL_BTS.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/GRID_STILL_BTS_3.jpg" loading="lazy" alt="">
+      <img class="media" src="https://www.olimpic.tv/wp-content/uploads/2023/02/STILL_ADIDAS.jpg" loading="lazy" alt="">
+    </div>
+
+  </main>
+
+  <script>
+    const video = document.getElementById("gmVideo");
+
+    function toggleMute() {
+      video.muted = !video.muted;
+    }
+  </script>
+
+</body>
+</html>
